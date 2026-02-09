@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV of Muhammad Shayan - Web Developer & Educator">
+    <title>Muhammad Shayan | CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#c5a059', // Updated to the requested gold color
+                        secondary: '#1e293b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* A4 Size Enforcement */
+        .a4-page {
+            width: 210mm;
+            height: 297mm;
+            overflow: hidden; /* Ensure no spillover */
+            background: white;
+            position: relative;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        @media print {
+            @page { size: A4; margin: 0; }
+            body { margin: 0; -webkit-print-color-adjust: exact; }
+            .no-print { display: none; }
+            .a4-page { box-shadow: none; height: 297mm; width: 210mm; }
+        }
+    </style>
+</head>
+<body style="background-color:#555 ;" class=" text-slate-800 font-sans min-h-screen flex justify-center items-center p-4">
+
+    <!-- Main Container (Fixed A4) -->
+    <div class="a4-page flex">
+        
+        <!-- Sidebar (Left) -->
+        <aside class="w-[32%] bg-[#1a1a1a] text-white p-6 flex flex-col relative h-full">
+            <!-- Decorative Circle -->
+            <div class="absolute -top-24 -left-24 w-64 h-64 bg-[#c5a059] rounded-full opacity-10 blur-3xl"></div>
+            
+            <!-- Profile Header -->
+            <div class="relative z-10 text-center mb-8 mt-4">
+                <!-- <div class="w-28 h-28 mx-auto bg-gradient-to-br from-[#c5a059] to-amber-700 rounded-full flex items-center justify-center text-3xl font-bold text-white shadow-lg mb-4 border-4 border-[#2d2d2d]">
+                    MS
+                </div> -->
+                <h1 class="text-2xl font-bold tracking-wider uppercase mb-1">Muhammad<br><span class="text-[#c5a059]">Shayan</span></h1>
+                <p class="text-slate-400 font-medium tracking-wide text-xs uppercase">Web Developer & Educator</p>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="relative z-10 mb-8 space-y-3">
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-widest border-b border-[#333333] pb-2 mb-3">Contact</h3>
+                
+                <div class="flex items-center gap-3">
+                    <div class="w-7 h-7 rounded bg-[#2d2d2d] flex items-center justify-center text-[#c5a059] text-xs">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="text-xs">
+                        <p class="text-slate-400 text-[10px]">Phone</p>
+                        <p class="font-medium">0317-1027397</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <div class="w-7 h-7 rounded bg-[#2d2d2d] flex items-center justify-center text-[#c5a059] text-xs">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="text-xs break-all">
+                        <p class="text-slate-400 text-[10px]">Email</p>
+                        <a href="mailto:shayan.javed091@gmail.com" class="font-medium hover:text-[#c5a059] transition-colors">shayan.javed091@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <div class="w-7 h-7 rounded bg-[#2d2d2d] flex items-center justify-center text-[#c5a059] text-xs">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="text-xs">
+                        <p class="text-slate-400 text-[10px]">Location</p>
+                        <p class="font-medium">Karachi, Pakistan</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="relative z-10 mb-8">
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-widest border-b border-[#333333] pb-2 mb-3">Skills</h3>
+                
+                <div class="mb-3">
+                    <p class="text-[10px] text-[#c5a059] font-bold uppercase mb-1">Frontend</p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">HTML5</span>
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">CSS3</span>
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">JS</span>
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">React</span>
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">Next.js</span>
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">Tailwind</span>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <p class="text-[10px] text-[#c5a059] font-bold uppercase mb-1">Backend</p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">Node.js</span>
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">Express</span>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="text-[10px] text-[#c5a059] font-bold uppercase mb-1">Database</p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">MongoDB</span>
+                        <span class="px-1.5 py-0.5 bg-[#2d2d2d] rounded text-[10px] text-slate-300 border border-[#333333]">Firebase</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="relative z-10">
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-widest border-b border-[#333333] pb-2 mb-3">Languages</h3>
+                <ul class="space-y-2 text-xs">
+                    <li class="flex justify-between items-center">
+                        <span>Urdu</span>
+                        <span class="text-[10px] bg-[#c5a059]/20 text-[#c5a059] px-1.5 py-0.5 rounded-full">Native</span>
+                    </li>
+                    <li class="flex justify-between items-center">
+                        <span>English</span>
+                        <span class="text-[10px] bg-[#2d2d2d] text-slate-300 px-1.5 py-0.5 rounded-full">Professional</span>
+                    </li>
+                    <li class="flex justify-between items-center">
+                        <span>Arabic</span>
+                        <span class="text-[10px] bg-[#2d2d2d] text-slate-300 px-1.5 py-0.5 rounded-full">Basic</span>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content (Right) -->
+        <main class="w-[68%] p-8 bg-white relative h-full flex flex-col">
+            <!-- Decorative Background Pattern -->
+            <div class="absolute top-0 right-0 w-48 h-48 bg-slate-50 rounded-bl-full -z-0 opacity-50"></div>
+
+            <!-- Summary -->
+            <section class="mb-8 relative z-10">
+                <h2 class="text-xl font-bold text-slate-800 mb-3 flex items-center gap-2">
+                    <span class="w-6 h-1 bg-[#c5a059] rounded-full"></span>
+                    Profile
+                </h2>
+                <p class="text-slate-600 leading-relaxed text-justify text-xs">
+                    Dedicated Web Developer and Teaching Aspirant with a strong academic background in Software Engineering and Islamic studies (Dars-e-Nizami). Skilled in modern web technologies and experienced in classroom teaching. Seeking opportunities in school teaching or entry-level web development to contribute, learn, and grow professionally.
+                </p>
+            </section>
+
+            <!-- Experience -->
+            <section class="mb-8 relative z-10">
+                <h2 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="w-6 h-1 bg-[#c5a059] rounded-full"></span>
+                    Experience
+                </h2>
+                
+                <div class="space-y-6 border-l-2 border-slate-100 ml-2 pl-6 relative">
+                    <!-- Item 1 -->
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full border-2 border-white bg-[#c5a059] shadow-sm"></span>
+                        <div class="flex justify-between items-baseline mb-1">
+                            <h3 class="font-bold text-sm text-slate-800">Software House Experience</h3>
+                            <span class="text-[10px] font-semibold text-[#c5a059] bg-amber-50 px-2 py-0.5 rounded-full">Web/Support</span>
+                        </div>
+                        <p class="text-xs text-slate-500 italic mb-2">Chat-Based Support / Web-Related</p>
+                        <ul class="list-disc ml-4 text-xs text-slate-600 space-y-1 marker:text-[#c5a059]">
+                            <li>Worked in a professional software house environment.</li>
+                            <li>Assisted in chat-based systems and client support.</li>
+                            <li>Improved teamwork and problem-solving skills.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full border-2 border-white bg-slate-400 shadow-sm"></span>
+                        <div class="flex justify-between items-baseline mb-1">
+                            <h3 class="font-bold text-sm text-slate-800">Teaching Experience</h3>
+                            <span class="text-[10px] font-semibold text-slate-600 bg-slate-100 px-2 py-0.5 rounded-full">3 Months</span>
+                        </div>
+                        <ul class="list-disc ml-4 text-xs text-slate-600 space-y-1 marker:text-slate-400">
+                            <li>Delivered lessons with clear explanations and discipline.</li>
+                            <li>Managed classroom activities and student engagement.</li>
+                            <li>Developed strong communication with students.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education -->
+            <section class="mb-auto relative z-10">
+                <h2 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="w-6 h-1 bg-[#c5a059] rounded-full"></span>
+                    Education
+                </h2>
+                
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="bg-slate-50 p-3 rounded-lg border border-slate-100">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-sm text-slate-800">BS Software Engineering</h3>
+                                <p class="text-xs text-slate-600 mt-0.5">UBIT - University of Karachi</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-[#c5a059] bg-white px-1.5 py-0.5 rounded border border-amber-100">In Progress</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-3 rounded-lg border border-slate-100">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-sm text-slate-800">Dars-e-Nizami (4th Year)</h3>
+                                <p class="text-xs text-slate-600 mt-0.5">Kanz-ul-Madaris Board</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-[#c5a059] bg-white px-1.5 py-0.5 rounded border border-amber-100">In Progress</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-3 rounded-lg border border-slate-100">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-sm text-slate-800">Intermediate</h3>
+                                <p class="text-xs text-slate-600 mt-0.5">Board of Intermediate Education Karachi (BIEK)</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-slate-500 bg-white px-1.5 py-0.5 rounded border border-slate-200">Completed</span>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 p-3 rounded-lg border border-slate-100">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-sm text-slate-800">Matriculation</h3>
+                                <p class="text-xs text-slate-600 mt-0.5">Board of Secondary Education Karachi (BSEK)</p>
+                            </div>
+                            <span class="text-[10px] font-bold text-slate-500 bg-white px-1.5 py-0.5 rounded border border-slate-200">Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Declaration -->
+            <div class="mt-4 pt-4 border-t border-slate-100">
+                <p class="text-[10px] text-slate-400 italic">
+                    I hereby declare that the information provided above is true and correct to the best of my knowledge.
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Floating Print Button -->
+    <button onclick="window.print()" class="no-print fixed bottom-8 right-8 bg-[#c5a059] text-white p-4 rounded-full shadow-xl hover:bg-amber-600 transition-all hover:scale-110 z-50 flex items-center gap-2 group">
+        <i class="fas fa-print"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 whitespace-nowrap">Print / Save PDF</span>
+    </button>
+
+</body>
+</html>
